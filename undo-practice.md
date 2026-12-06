@@ -9,3 +9,7 @@
 
 ## Cherry-pick
 - Copied the hotfix commit onto `release-1.x` with `git cherry-pick`.
+
+## Bisect
+- `git bisect run python3 test_calc.py` blamed `0b982a2 Tweak add` as the first bad commit.
+- Reverted it, and the tests pass again. Tagged `v1.0.0`.
